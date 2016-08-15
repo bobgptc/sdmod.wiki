@@ -2,18 +2,5 @@
 * abc
 * def
 
-@startuml
+![](http://uml.mvnsearch.org/github/linux-china/plantuml-gist/blob/master/src/main/uml/plantuml_gist.puml)
 
-package "PlantUML Repository" {
-    [Gitlab]
-    [Github]
-    [Github Gist]
-}
-
-[PlantUMLRenderServlet] --> [Gitlab]
-[PlantUMLRenderServlet] --> [Github]
-[PlantUMLRenderServlet] --> [Github Gist]
-
-HTTP <-- [PlantUMLRenderServlet]
-
-@enduml
